@@ -7,20 +7,48 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Este es blog personal. Las cosas dichas aqui no representan la opinion de mi empleador , ©2018-2026</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 20:22:05 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:00:00 -0600</lastBuildDate>
     <atom:link href="https://www.patux.net/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Filosofía</title>
+      <link>https://www.patux.net/tags/filosof%C3%ADa/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/tags/filosof%C3%ADa/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Libros</title>
+      <link>https://www.patux.net/tags/libros/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/tags/libros/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open Source</title>
+      <link>https://www.patux.net/tags/open-source/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/tags/open-source/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reflexión</title>
+      <link>https://www.patux.net/tags/reflexi%C3%B3n/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/tags/reflexi%C3%B3n/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tecnología</title>
+      <link>https://www.patux.net/tags/tecnolog%C3%ADa/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/tags/tecnolog%C3%ADa/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Creatividad</title>
       <link>https://www.patux.net/tags/creatividad/</link>
       <pubDate>Tue, 24 Nov 2026 20:22:05 -0600</pubDate>
       <guid>https://www.patux.net/tags/creatividad/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Filosofía</title>
-      <link>https://www.patux.net/tags/filosof%C3%ADa/</link>
-      <pubDate>Tue, 24 Nov 2026 20:22:05 -0600</pubDate>
-      <guid>https://www.patux.net/tags/filosof%C3%ADa/</guid>
       <description></description>
     </item>
     <item>
@@ -122,20 +150,6 @@
       <description></description>
     </item>
     <item>
-      <title>Open Source</title>
-      <link>https://www.patux.net/tags/open-source/</link>
-      <pubDate>Fri, 05 Jun 2026 21:30:00 -0600</pubDate>
-      <guid>https://www.patux.net/tags/open-source/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Tecnología</title>
-      <link>https://www.patux.net/tags/tecnolog%C3%ADa/</link>
-      <pubDate>Fri, 05 Jun 2026 21:30:00 -0600</pubDate>
-      <guid>https://www.patux.net/tags/tecnolog%C3%ADa/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Aritmética Binaria</title>
       <link>https://www.patux.net/tags/aritm%C3%A9tica-binaria/</link>
       <pubDate>Wed, 03 Jun 2026 00:16:00 -0600</pubDate>
@@ -182,13 +196,6 @@
       <link>https://www.patux.net/tags/latex/</link>
       <pubDate>Mon, 25 May 2026 17:22:00 -0600</pubDate>
       <guid>https://www.patux.net/tags/latex/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Libros</title>
-      <link>https://www.patux.net/tags/libros/</link>
-      <pubDate>Mon, 25 May 2026 17:22:00 -0600</pubDate>
-      <guid>https://www.patux.net/tags/libros/</guid>
       <description></description>
     </item>
     <item>
