@@ -10,6 +10,13 @@
     <lastBuildDate>Sun, 20 Dec 2026 10:00:00 -0600</lastBuildDate>
     <atom:link href="https://www.patux.net/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Arte</title>
+      <link>https://www.patux.net/tags/arte/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/tags/arte/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Filosofía</title>
       <link>https://www.patux.net/tags/filosof%C3%ADa/</link>
       <pubDate>Sun, 20 Dec 2026 10:00:00 -0600</pubDate>
@@ -210,13 +217,6 @@
       <link>https://www.patux.net/tags/autorreflexi%C3%B3n/</link>
       <pubDate>Sat, 13 Sep 2025 19:11:07 -0600</pubDate>
       <guid>https://www.patux.net/tags/autorreflexi%C3%B3n/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Arte</title>
-      <link>https://www.patux.net/tags/arte/</link>
-      <pubDate>Wed, 03 Sep 2025 10:42:13 -0600</pubDate>
-      <guid>https://www.patux.net/tags/arte/</guid>
       <description></description>
     </item>
     <item>
