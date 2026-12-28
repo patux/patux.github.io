@@ -80,7 +80,7 @@
 &lt;li&gt;Content = What do I want to say?&lt;/li&gt;
 &lt;/ul&gt;
 &lt;ol start=&#34;2&#34;&gt;
-&lt;li&gt;𝐓𝐡𝐞𝐲 𝐮𝐬𝐞 𝐭𝐡𝐞 &lt;a href=&#34;#bmw-method&#34;&gt;𝐁𝐌𝐖&lt;/a&gt; 𝐦𝐞𝐭𝐡𝐨𝐝 𝐟𝐨𝐫 𝐂𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐨𝐧 𝐂𝐨𝐦𝐦𝐚𝐧𝐝&lt;/li&gt;
+&lt;li&gt;𝐓𝐡𝐞𝐲 𝐮𝐬𝐞 𝐭𝐡𝐞 &lt;a href=&#34;https://www.patux.net/posts/2026/atomic-habits-communicator/#bmw-method&#34;&gt;𝐁𝐌𝐖&lt;/a&gt; 𝐦𝐞𝐭𝐡𝐨𝐝 𝐟𝐨𝐫 𝐂𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐨𝐧 𝐂𝐨𝐦𝐦𝐚𝐧𝐝&lt;/li&gt;
 &lt;/ol&gt;
 &lt;ul&gt;
 &lt;li&gt;Body: They use sighing, breathing, moving&lt;/li&gt;
@@ -167,7 +167,7 @@ La mayoría de nosotros pasamos años estudiando computacion y casi ninguno de e
       <link>https://www.patux.net/posts/2026/linkhut/</link>
       <pubDate>Fri, 05 Jun 2026 21:30:00 -0600</pubDate>
       <guid>https://www.patux.net/posts/2026/linkhut/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Delicious_(website)&#34;&gt;del.icio.us&lt;/a&gt;&lt;/strong&gt; era mi sitio favorito para guardar bookmarks, organizarlos y, sobre todo, no perderlos en entre diferentes cambios de dispositivo, navegador o sistema.  Hubo un tiempo en que pasaba horas explorando en del.icio.us porque la calidad de urls que guardaba la comunidad era interesantisima.&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Delicious_%28website%29&#34;&gt;del.icio.us&lt;/a&gt;&lt;/strong&gt; era mi sitio favorito para guardar bookmarks, organizarlos y, sobre todo, no perderlos en entre diferentes cambios de dispositivo, navegador o sistema.  Hubo un tiempo en que pasaba horas explorando en del.icio.us porque la calidad de urls que guardaba la comunidad era interesantisima.&lt;/p&gt;
 &lt;p&gt;Recientemente, busque opciones y encontre el link a un hilo de &lt;a href=&#34;https://news.ycombinator.com/item?id=32506168&#34;&gt;Hacker News&lt;/a&gt; donde mencionaba una alternativa que captura esa esencia de simplicidad y utilidad: &lt;a href=&#34;http://linkhut.org&#34;&gt;linkhut&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;qué-es-linkhut&#34;&gt;¿Qué es linkhut?&lt;/h3&gt;
 &lt;p&gt;linkhut es un servicio de marcadores (bookmarks) que se enfoca en la velocidad y la facilidad de uso. linkhut se mantiene fiel a la idea original de guardar y compartir enlaces.&lt;/p&gt;</description>
@@ -256,9 +256,9 @@ requerir consentimiento explícito.&lt;/p&gt;</description>
       <guid>https://www.patux.net/posts/2025/arte2/</guid>
       <description>&lt;p&gt;Igual que mi post anterior, encontre recientemente mientras limpiaba mi folder &lt;code&gt;~/Downloads&lt;/code&gt; y para mi facil acceso dejo en mi blog los links.&lt;/p&gt;
 &lt;p&gt;Soy fan del arte desde el año 2013. Desde que lo descubri nunca ha dejado de asombrarme la cascada de emociones que nos puede provocar o sentir.&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;Pollice Verso&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean-Leon_Gerome_Pollice_Verso.jpg&#34; title=&#34;Pollice Verso - Jean-Leon Gerome 1872&#34;&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;The Creation of Adam&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1920px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg&#34; title=&#34;The Creation of Adam - Michelangelo 1508 - 1512&#34;&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;Adam and Eve Are Driven out of Eden - Gustave Dore 1866&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/0/01/003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg&#34; title=&#34;Adam and Eve Are Driven out of Eden - Gustave Dore 1866&#34;&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;img alt=&#34;Pollice Verso&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean-Leon_Gerome_Pollice_Verso.jpg&#34; title=&#34;Pollice Verso - Jean-Leon Gerome 1872&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;The Creation of Adam&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1920px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg&#34; title=&#34;The Creation of Adam - Michelangelo 1508 - 1512&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Adam and Eve Are Driven out of Eden - Gustave Dore 1866&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/0/01/003.Adam_and_Eve_Are_Driven_out_of_Eden.jpg&#34; title=&#34;Adam and Eve Are Driven out of Eden - Gustave Dore 1866&#34;&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Arte y Sentimientos</title>
@@ -272,7 +272,7 @@ Me senti fascinado, principalmente porque en mi casa tengo una replica de &lt;a 
     &lt;img loading=&#34;lazy&#34; src=&#34;https://www.patux.net/images/sentimientos.jpeg&#34;/&gt; 
 &lt;/figure&gt;
 
-&lt;p&gt;&lt;img alt=&#34;Ivan the Terrible and His Son Ivan on 16&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg/1920px-Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg&#34; title=&#34;Ivan the Terrible and His Son Ivan on 16 November 1581 - Ilya Repin 1883/1885&#34;&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;img alt=&#34;Ivan the Terrible and His Son Ivan on 16&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg/1920px-Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg&#34; title=&#34;Ivan the Terrible and His Son Ivan on 16 November 1581 - Ilya Repin 1883/1885&#34;&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>50 consejos de un hombre de 80 años</title>
