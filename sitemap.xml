@@ -2,25 +2,40 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.patux.net/tags/arte/</loc>
-    <lastmod>2026-12-20T10:00:00-06:00</lastmod>
+    <loc>https://www.patux.net/tags/educaci%C3%B3n/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.patux.net/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/tags/github/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/tags/open-source/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/posts/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/posts/2026/security-101-traducciones-desactualizadas/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/tags/seguridad/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/tags/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/tags/tecnolog%C3%ADa/</loc>
+    <lastmod>2026-12-27T10:00:00-06:00</lastmod>
+  </url><url>
+    <loc>https://www.patux.net/tags/arte/</loc>
     <lastmod>2026-12-20T10:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.patux.net/tags/libross/</loc>
     <lastmod>2026-12-20T10:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.patux.net/posts/2026/noviembre-tecnologia-libros-y-arte/</loc>
-    <lastmod>2026-12-20T10:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://www.patux.net/posts/</loc>
-    <lastmod>2026-12-20T10:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://www.patux.net/tags/</loc>
-    <lastmod>2026-12-20T10:00:00-06:00</lastmod>
-  </url><url>
-    <loc>https://www.patux.net/tags/tecnolog%C3%ADa/</loc>
     <lastmod>2026-12-20T10:00:00-06:00</lastmod>
   </url><url>
     <loc>https://www.patux.net/posts/2026/12-reglas-de-rick-rubin-para-desbloquearse/</loc>
@@ -87,9 +102,6 @@
     <lastmod>2026-06-05T21:30:00-06:00</lastmod>
   </url><url>
     <loc>https://www.patux.net/posts/2026/linkhut/</loc>
-    <lastmod>2026-06-05T21:30:00-06:00</lastmod>
-  </url><url>
-    <loc>https://www.patux.net/tags/open-source/</loc>
     <lastmod>2026-06-05T21:30:00-06:00</lastmod>
   </url><url>
     <loc>https://www.patux.net/tags/aritm%C3%A9tica-binaria/</loc>

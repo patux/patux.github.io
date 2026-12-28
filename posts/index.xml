@@ -7,8 +7,16 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Este es blog personal. Las cosas dichas aqui no representan la opinion de mi empleador , ©2018-2026</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 10:00:00 -0600</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:00:00 -0600</lastBuildDate>
     <atom:link href="https://www.patux.net/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Security-101: las traducciones se quedaron atrás</title>
+      <link>https://www.patux.net/posts/2026/security-101-traducciones-desactualizadas/</link>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 -0600</pubDate>
+      <guid>https://www.patux.net/posts/2026/security-101-traducciones-desactualizadas/</guid>
+      <description>&lt;p&gt;Este fin de semana me puse a buscar libros, artículos o trainings de seguridad sobre todo en torno a GitHub. Encontré el de &lt;a href=&#34;https://github.com/microsoft/Security-101&#34;&gt;Security-101&lt;/a&gt;, el curso de ciberseguridad para principiantes que publicó Microsoft bajo la &lt;a href=&#34;https://github.com/microsoft/Security-101/blob/main/LICENSE&#34;&gt;licencia CC0 1.0 Universal&lt;/a&gt;. Es gratis, no pide cuenta y está pensado para leerse sin saber programar, lo cual me parece excelente para quien quiere entrar al tema.&lt;/p&gt;
+&lt;p&gt;Lo que me llamó la atención no fue el contenido en inglés, sino las traducciones. El repo tiene 54 idiomas, generados con &lt;a href=&#34;https://github.com/Azure/co-op-translator&#34;&gt;Co-op Translator&lt;/a&gt;, y al revisarlos encontré varios detalles.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Noviembre: tecnología, libros y arte</title>
       <link>https://www.patux.net/posts/2026/noviembre-tecnologia-libros-y-arte/</link>
