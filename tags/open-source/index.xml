@@ -4,6 +4,11 @@
     <title>Open Source on Geronimo Orozco</title>
     <link>https://www.patux.net/tags/open-source/</link>
     <description>Recent content in Open Source on Geronimo Orozco</description>
+    <image>
+      <title>Geronimo Orozco</title>
+      <url>https://www.patux.net/images/default-cover.jpg</url>
+      <link>https://www.patux.net/images/default-cover.jpg</link>
+    </image>
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Este es blog personal. Las cosas dichas aqui no representan la opinion de mi empleador , ©2018-2026</copyright>
@@ -22,7 +27,7 @@
       <link>https://www.patux.net/posts/2026/linkhut/</link>
       <pubDate>Fri, 05 Jun 2026 21:30:00 -0600</pubDate>
       <guid>https://www.patux.net/posts/2026/linkhut/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Delicious_%28website%29&#34;&gt;del.icio.us&lt;/a&gt;&lt;/strong&gt; era mi sitio favorito para guardar bookmarks, organizarlos y, sobre todo, no perderlos en entre diferentes cambios de dispositivo, navegador o sistema.  Hubo un tiempo en que pasaba horas explorando en del.icio.us porque la calidad de urls que guardaba la comunidad era interesantisima.&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Delicious_(website)&#34;&gt;del.icio.us&lt;/a&gt;&lt;/strong&gt; era mi sitio favorito para guardar bookmarks, organizarlos y, sobre todo, no perderlos en entre diferentes cambios de dispositivo, navegador o sistema.  Hubo un tiempo en que pasaba horas explorando en del.icio.us porque la calidad de urls que guardaba la comunidad era interesantisima.&lt;/p&gt;
 &lt;p&gt;Recientemente, busque opciones y encontre el link a un hilo de &lt;a href=&#34;https://news.ycombinator.com/item?id=32506168&#34;&gt;Hacker News&lt;/a&gt; donde mencionaba una alternativa que captura esa esencia de simplicidad y utilidad: &lt;a href=&#34;http://linkhut.org&#34;&gt;linkhut&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&#34;qué-es-linkhut&#34;&gt;¿Qué es linkhut?&lt;/h3&gt;
 &lt;p&gt;linkhut es un servicio de marcadores (bookmarks) que se enfoca en la velocidad y la facilidad de uso. linkhut se mantiene fiel a la idea original de guardar y compartir enlaces.&lt;/p&gt;</description>
